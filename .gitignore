@@ -25,3 +25,6 @@ _vizdoom.ini
 .DS_Store
 .idea/
 .vscode/
+
+# Generated video demos
+/demo_*.mp4
